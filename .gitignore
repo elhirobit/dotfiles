@@ -1,0 +1,14 @@
+# Fish machine-specific variables
+.config/fish/fish_variables
+
+# Temporary and backup files
+*.new
+*.bak
+*~
+*.swp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key

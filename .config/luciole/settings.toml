@@ -1,0 +1,11 @@
+schema_version = 1
+
+[browser]
+corner_radius_scale = 0.55
+grid_icon_size = 80
+remember_folder_views = true
+show_hidden = true
+show_preview = false
+show_sidebar = true
+time_format = "12h"
+view_mode = "grid"
