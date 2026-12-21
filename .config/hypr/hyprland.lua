@@ -75,8 +75,8 @@ require("hyprland.keybinds")
 maybe_create(home .. "/.config/caelestia/hypr-user.lua")
 require("hypr-user")
 
--- HyprMod managed settings
-require("hyprland-gui")
+-- HyprMod managed settings (for hyprmod settings)
+--require("hyprland-gui")
 
 
 
