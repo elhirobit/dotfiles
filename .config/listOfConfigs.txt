@@ -1,0 +1,6 @@
+fastfetch
+fish
+hypr
+kitty
+luciole
+noctalia

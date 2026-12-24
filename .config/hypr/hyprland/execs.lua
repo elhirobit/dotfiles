@@ -3,7 +3,7 @@ local fn   = require("utils.functions")
 
 hl.on("hyprland.start", function()
     --infinite canvas 
-    hl.exec_cmd("python3 ~/scripts/infinite_desktop_core.py 1.6 > /tmp/infinite-desktop.log 2>&1")
+    --hl.exec_cmd("python3 ~/scripts/infinite_desktop_core.py 1.6 > /tmp/infinite-desktop.log 2>&1")
 
     --dolphin partitioning
     hl.exec_cmd("/run/current-system/sw/libexec/polkit-gnome-authentication-agent-1")
@@ -32,6 +32,10 @@ hl.on("hyprland.start", function()
 
     -- Start shell
     hl.exec_cmd("noctalia")
+
+    --start kitty
+    hl.exec_cmd("sleep 2 && kitty --title startup-terminal")
+
     --mpv
     --hl.exec_cmd("sleep 2 && mpv ~/Music/softcore.mp3")
     --hl.exec_cmd("sleep 1 && kitty")
@@ -65,6 +69,8 @@ local function apply_resizer_rules(win)
     }
     local pip_actions = fn.move_actions(win) or {}
 
+    -- Startup Kitty only
+    --fn.resizer(win, match_title("^startup-terminal$", true), 70, 70, float_center)
     -- Bitwarden
     fn.resizer(win, match_class("Bitwarden", true), 20, 54, float_center)                                                -- Native app
     fn.resizer(win, match_title("^Extension: %(Bitwarden Password Manager%) %- Bitwarden", false), 20, 54, float_center) -- Firefox

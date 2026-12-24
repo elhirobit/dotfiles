@@ -217,6 +217,24 @@ hl.layer_rule({ match = { namespace = "selection" }, animation = "fade" })      
 hl.layer_rule({ match = { namespace = "wayfreeze" }, animation = "fade" })                  -- wayfreeze
 hl.layer_rule({ match = { namespace = "launcher" }, animation = "popin 80%", blur = true }) -- Fuzzel
 
--- Shell
-hl.layer_rule({ match = { namespace = "caelestia-(border-exclusion|area-picker)" }, no_anim = true })
-hl.layer_rule({ match = { namespace = "caelestia-(drawers|background)" }, animation = "fade" })
+--opens every app on float 
+--hl.window_rule({
+  -- name = "float_everything",
+   -- match = {class = ".*"},
+   -- float = true,
+   -- rounding = 10,
+   -- size = { 1000,650 },
+--})
+-- make kitty opens as float (sometimes i use that, feels great with some specific wallpapers) just uncomment it
+
+ hl.window_rule({
+    --opacity = "0.90 override 0.90",
+    match = { class = "kitty" },
+    float = true,
+    size = { 1000, 650 },
+    rounding = 10,
+})
+
+
+
+

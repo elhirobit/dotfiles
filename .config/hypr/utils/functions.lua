@@ -256,9 +256,8 @@ local function toggle(special_workspace)
 
         -- Generic special workspace toggle: close if any is open, or open "special"
         if special_workspace == "specialws" then
-            local target = active_workspace and active_workspace.name:gsub("^special:", "") or "special"
-            return hl.dispatch(hl.dsp.workspace.toggle_special(target))
-        end
+            return hl.dispatch(hl.dsp.workspace.toggle_special("specialws"))
+            end
 
         local on_correct_ws = active_workspace and active_workspace.name == "special:" .. special_workspace
 

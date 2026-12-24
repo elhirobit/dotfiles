@@ -54,7 +54,7 @@ end
 hl.monitor({
     output   = "",
     mode     = "preferred",
-    position = "auto",
+    position = "3840x0",
     scale    = 1,
 })
 
@@ -71,15 +71,9 @@ require("hyprland.rules")
 require("hyprland.gestures")
 require("hyprland.keybinds")
 
--- User configs
-maybe_create(home .. "/.config/caelestia/hypr-user.lua")
-require("hypr-user")
-
--- HyprMod managed settings (for hyprmod settings)
---require("hyprland-gui")
-
-
 
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
+
+

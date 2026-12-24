@@ -37,13 +37,13 @@ return {
 
     -- Gaps
     workspaceGaps              = 20,
-    windowGapsIn               = 2,
+    windowGapsIn               = 1,
     windowGapsOut              = 10,
     singleWindowGapsOut        = 10,
 
     -- Window styling
     windowOpacity              = 1,
-    windowRounding             = 7,
+    windowRounding             = 10,
     windowRoundingPower        = 2,
     windowBorderSize           = 0,
     activeWindowBorderColour   = "rgba(" .. scheme.primary .. "e6)",
@@ -102,7 +102,7 @@ return {
     kbPinWindow                = "SUPER + P",
     kbWindowFullscreen         = "SUPER + F",
     kbWindowBorderedFullscreen = "SUPER + ALT + F",
-    kbToggleWindowFloating     = "SUPER + ALT + Space",
+    kbToggleWindowFloating     = "SUPER + CTRL + F",
     kbCloseWindow              = "ALT+F4",
 
     -- Special workspaces toggles
