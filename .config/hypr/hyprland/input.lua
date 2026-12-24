@@ -26,11 +26,11 @@ hl.config({
 })
 
 -- Monitors (optional, you can modify or completely remove, depends on your screen)
-hl.monitor({
-    output = "HDMI-A-1",
-    disabled = false,
-    mode = "1920x1080@60.00Hz",
-    position = "5760x0",
-    scale = 1,
-    cm = "srgb",
-})
+--hl.monitor({
+ --   output = "HDMI-A-1",
+  --  disabled = false,
+  --  mode = "1920x1080@60.00Hz",
+   -- position = "5760x0",
+   -- scale = 1,
+   -- cm = "srgb",
+--})
